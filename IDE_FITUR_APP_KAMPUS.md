@@ -35,7 +35,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Cari Tim
+* **Deskripsi Singkat:** Fitur untuk mencari dan membentuk tim proyek, lomba, atau PKM berdasarkan keahlian. Mahasiswa membuat profil singkat (skill, minat, portofolio) lalu bisa memposting kebutuhan anggota atau mengirim undangan ke mahasiswa lain.
+* **Target Pengguna Utama:** Mahasiswa S1 DTETI
+* **Value Proposition:** Mempermudah pembentukan tim lintas angkatan dan prodi, serta meningkatkan partisipasi mahasiswa dalam lomba dan proyek kolaboratif.
+* **Diajukan oleh:** 533049
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### D. Administrasi & Layanan Pendukung ⚙️
