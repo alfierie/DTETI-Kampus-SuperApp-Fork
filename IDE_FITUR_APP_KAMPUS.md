@@ -14,7 +14,7 @@ Tambahkan ide Anda sebagai satu blok entri baru.
 Format & Contoh Pengajuan Ide Fitur:
 
 * **Nama Fitur:** CariTim
-* **Deskripsi Singkat:** Fitur ini memungkinkan dan mempermudah mahasiswa untuk mencari dan mendapatkan tim untuk perlombaan
+* **Deskripsi Singkat:** "CariTim" is a feature designed for searching and forming teams for projects, competitions, or student creativity programs (PKM) based on specific skills: students create a brief profile (highlighting their skills, interests, and portfolio) and can then post requests for team members or send invitations to other students. 
 * **Target Pengguna Utama:** Mahasiswa DTETI
 * **Value Proposition:** Mempermudah pencarian tim untuk perlombaan, dan meningkatkan kecocokan rekan tim
 * **Diajukan oleh:** 533049
